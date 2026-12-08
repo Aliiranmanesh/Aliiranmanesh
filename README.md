@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Ali Iranmanesh</h1>
+<h3 align="center">Aspiring Application Developer (Fachinformatiker AE) · Python · Django · GNU/Linux</h3>
 
-<!--
-**Aliiranmanesh/Aliiranmanesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I hold a degree in Computer Software Technology and I learn best by building things —
+from WordPress sites to web applications with Python and Django.
+My next step: an **Ausbildung as Fachinformatiker für Anwendungsentwicklung** in Germany,
+to gain real-world experience in a professional team.
 
-Here are some ideas to get you started:
+### 🧰 Tech
+Python · Django · HTML · CSS · JavaScript · Bash · WordPress · MySQL · Git · Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Contact
+ali.ir.dev@gmail.com · 🇩🇪 German B2 (Goethe-Zertifikat)
